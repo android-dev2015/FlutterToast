@@ -1,3 +1,8 @@
+## [Unreleased]
+
+- Migrated Android builds to built-in Kotlin with a JVM 21 target.
+- Raised the minimum supported SDKs to Dart 3.12 and Flutter 3.47.
+
 ## [9.1.0]
 - Migrated ios to SPM
 
